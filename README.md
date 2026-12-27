@@ -1,4 +1,8 @@
-<img src="assets/banner.png" width="100%" alt="Ahmed Samy, automation and backend developer. A small workflow diagram: a message comes in, AI and logic handle it, the order is saved and a reply is sent."/>
+<img src="assets/cover.jpg" width="100%" alt="Helwan National University cover image"/>
+
+# Hi, I'm Ahmed Samy 👋
+
+**I build bots that work while you sleep.** n8n, Node.js, Python and AI integrations.
 
 I build automations, bots and backends that save businesses time. I study **Intelligent Systems Engineering** at Helwan National University in Cairo, Egypt, and I come from an **IT, networking and cybersecurity** background.
 
