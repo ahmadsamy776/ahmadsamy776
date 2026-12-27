@@ -2,7 +2,7 @@
 
 # Hi, I'm Ahmed Samy
 
-**I build bots that work while you sleep.** AI, machine learning, robotics and automation.
+**I build bots that work while you sleep.** AI, machine learning, robotics, automation and networking.
 
 I build automations, bots and backends that save businesses time. I study **Intelligent Systems Engineering** at Helwan National University in Cairo, Egypt, and I come from an **IT, networking and cybersecurity** background.
 
@@ -37,6 +37,20 @@ Order a tea from your phone, and a robot brings it to your office door and unloc
 
 *The team, left to right: Ahmed Waled, Ahmed Samy, Mohamed Osama, Ahmed Morshid and Ismail Farag.*
 
+#### Smart campus network slicing (SDN)
+
+<img src="assets/network.jpg" width="100%" alt="Smart Campus Network Slicing: a diagram of core, building and access switches connected to groups of devices"/>
+
+One YAML file controls a whole campus network. Our controller turns it into OpenFlow rules that separate students, staff, labs, cameras, servers and guests, and the rules can change while the network is running. We built and tested it on an emulated campus of 11 switches and 26 hosts in Mininet.
+
+- **Isolation:** all 377 access tests between the groups passed.
+- **Exam mode:** the labs lose internet access about 6.5 ms after one click.
+- **Bandwidth:** each camera stays at about 4.9 Mb/s, under its 5 Mb/s limit.
+
+[Watch the demo on LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542968747632951297)
+
+*Built by the same team: Ahmed Waled, Ahmed Samy, Mohamed Osama, Ahmed Morshid and Ismail Farag.*
+
 #### AI Agency
 
 <a href="https://github.com/ahmadsamy776/ai-agency"><img src="https://raw.githubusercontent.com/ahmadsamy776/ai-agency/main/docs/office.png" width="100%" alt="AI Agency dashboard: a pixel-art office where AI staff work, next to a proposal waiting for approval"/></a>
@@ -67,9 +81,14 @@ Order a tea from your phone, and a robot brings it to your office door and unloc
 <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
 <img src="https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP8266"/>
 
-**Tools and networking**<br/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+**Networking**<br/>
 <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco"/>
+<img src="https://img.shields.io/badge/OpenFlow-2336D6?style=flat-square" alt="OpenFlow"/>
+<img src="https://img.shields.io/badge/Open_vSwitch-2336D6?style=flat-square" alt="Open vSwitch"/>
+<img src="https://img.shields.io/badge/Mininet-2336D6?style=flat-square" alt="Mininet"/>
+
+**Tools**<br/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 
 ### Certifications
 
