@@ -19,7 +19,25 @@ I build automations, bots and backends that save businesses time. I study **Inte
 <tr><td><b>Web</b></td><td>Websites, landing pages and dashboards</td></tr>
 </table>
 
-### Featured project
+### Featured projects
+
+#### Autonomous campus delivery robot
+
+<img src="assets/robot.jpg" width="100%" alt="The delivery robot: a small four-wheeled car carrying a phone camera, an ultrasonic sensor and a cargo box"/>
+
+Order a tea from your phone, and a robot brings it to your office door and unlocks its box when you enter your PIN. My team and I built this first prototype to serve three offices on campus.
+
+- **Navigation:** a phone camera reads QR codes on the floor with OpenCV, corrects the robot's path, and plans the route to the office.
+- **Software:** a FastAPI and WebSockets backend, with an ordering portal, a kitchen dashboard and a live digital twin.
+- **Hardware:** an Arduino Uno and an ESP8266, an ultrasonic sensor for obstacles, and a servo lock on the box.
+
+[Watch the demo on LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542668420023050240)
+
+<img src="assets/robot-team.jpg" width="100%" alt="The robot team holding the prototype: Ahmed Waled, Ahmed Samy, Mohamed Osama, Ahmed Morshid and Ismail Farag"/>
+
+*The team, left to right: Ahmed Waled, Ahmed Samy, Mohamed Osama, Ahmed Morshid and Ismail Farag.*
+
+#### AI Agency
 
 <a href="https://github.com/ahmadsamy776/ai-agency"><img src="https://raw.githubusercontent.com/ahmadsamy776/ai-agency/main/docs/office.png" width="100%" alt="AI Agency dashboard: a pixel-art office where AI staff work, next to a proposal waiting for approval"/></a>
 
@@ -37,11 +55,17 @@ I build automations, bots and backends that save businesses time. I study **Inte
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
 <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
 
 **Automation and messaging**<br/>
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/>
 <img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
 <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/>
+
+**Robotics and vision**<br/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
+<img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
+<img src="https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP8266"/>
 
 **Tools and networking**<br/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
