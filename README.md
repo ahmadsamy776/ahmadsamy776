@@ -1,8 +1,8 @@
 <img src="assets/cover.jpg" width="100%" alt="Helwan National University cover image"/>
 
-# Hi, I'm Ahmed Samy 👋
+# Hi, I'm Ahmed Samy
 
-**I build bots that work while you sleep.** n8n, Node.js, Python and AI integrations.
+**I build bots that work while you sleep.** AI, machine learning, robotics and automation.
 
 I build automations, bots and backends that save businesses time. I study **Intelligent Systems Engineering** at Helwan National University in Cairo, Egypt, and I come from an **IT, networking and cybersecurity** background.
 
@@ -18,6 +18,12 @@ I build automations, bots and backends that save businesses time. I study **Inte
 <tr><td><b>Ticketing and support systems</b></td><td>Tools for handling customer requests</td></tr>
 <tr><td><b>Web</b></td><td>Websites, landing pages and dashboards</td></tr>
 </table>
+
+### Featured project
+
+<a href="https://github.com/ahmadsamy776/ai-agency"><img src="https://raw.githubusercontent.com/ahmadsamy776/ai-agency/main/docs/office.png" width="100%" alt="AI Agency dashboard: a pixel-art office where AI staff work, next to a proposal waiting for approval"/></a>
+
+**[AI Agency](https://github.com/ahmadsamy776/ai-agency)** is a small team of AI agents that finds freelance jobs, scores how well they fit, drafts proposals and plans the work. The owner approves every step, and nothing is sent automatically. Built with Node.js and MySQL.
 
 ### Tech stack
 
