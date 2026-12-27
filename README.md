@@ -23,7 +23,7 @@ I build automations, bots and backends that save businesses time. I study **Inte
 
 #### Autonomous campus delivery robot
 
-<img src="assets/robot.jpg" width="100%" alt="The delivery robot: a small four-wheeled car carrying a phone camera, an ultrasonic sensor and a cargo box"/>
+<img src="assets/robot.jpg" width="100%" alt="The delivery robot: a small wheeled car carrying a phone camera, an ultrasonic sensor and a cargo box"/>
 
 Order a tea from your phone, and a robot brings it to your office door and unlocks its box when you enter your PIN. My team and I built this first prototype to serve three offices on campus.
 
