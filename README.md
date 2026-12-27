@@ -6,14 +6,14 @@ I build automations, bots and backends that save businesses time. I study **Inte
 
 ### What I build
 
-| | |
-|---|---|
-| **Workflow automation** | n8n flows that connect apps, forms, sheets, CRMs and email |
-| **WhatsApp and Telegram bots** | Support, notifications, booking and order flows |
-| **REST APIs and backends** | Node.js and MySQL |
-| **AI integrations** | Claude, Gemini and OpenAI models inside real workflows |
-| **Ticketing and support systems** | Tools for handling customer requests |
-| **Web** | Websites, landing pages and dashboards |
+<table>
+<tr><td><b>Workflow automation</b></td><td>n8n flows that connect apps, forms, sheets, CRMs and email</td></tr>
+<tr><td><b>WhatsApp and Telegram bots</b></td><td>Support, notifications, booking and order flows</td></tr>
+<tr><td><b>REST APIs and backends</b></td><td>Node.js and MySQL</td></tr>
+<tr><td><b>AI integrations</b></td><td>Claude, Gemini and OpenAI models inside real workflows</td></tr>
+<tr><td><b>Ticketing and support systems</b></td><td>Tools for handling customer requests</td></tr>
+<tr><td><b>Web</b></td><td>Websites, landing pages and dashboards</td></tr>
+</table>
 
 ### Tech stack
 
