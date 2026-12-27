@@ -1,45 +1,50 @@
-<h1 align="center">Hi, I'm Ahmed Samy 👋</h1>
-<h3 align="center">Automation & Backend Developer · n8n · Node.js · Python · AI Integrations</h3>
+<img src="assets/banner.png" width="100%" alt="Ahmed Samy, automation and backend developer. A small workflow diagram: a message comes in, AI and logic handle it, the order is saved and a reply is sent."/>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ahmed-samy-01159a367/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</p>
+I build automations, bots and backends that save businesses time. I study **Intelligent Systems Engineering** at Helwan National University in Cairo, Egypt, and I come from an **IT, networking and cybersecurity** background.
 
-I build automations, bots and backends that save businesses time.
-I study **Intelligent Systems Engineering** at Helwan National University (Cairo, Egypt) and come from an **IT, networking and cybersecurity** background.
+<a href="https://www.linkedin.com/in/ahmed-samy-01159a367/"><img src="https://img.shields.io/badge/Message_me_on_LinkedIn-2336D6?style=for-the-badge" alt="Message me on LinkedIn"/></a>
 
-### 🛠️ What I build
-- ⚙️ **Workflow automation** with n8n: connecting apps, forms, sheets, CRMs and email
-- 💬 **WhatsApp & Telegram bots**: support, notifications, booking and order flows
-- 🔌 **REST APIs & backends** with Node.js and MySQL
-- 🤖 **AI integrations**: putting LLMs (Claude, Gemini, OpenAI) into real workflows
-- 🎫 **Ticketing & support systems**
-- 🌐 **Websites, landing pages & dashboards**
+### What I build
 
-### 🧰 Tech stack
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white"/>
-</p>
+| | |
+|---|---|
+| **Workflow automation** | n8n flows that connect apps, forms, sheets, CRMs and email |
+| **WhatsApp and Telegram bots** | Support, notifications, booking and order flows |
+| **REST APIs and backends** | Node.js and MySQL |
+| **AI integrations** | Claude, Gemini and OpenAI models inside real workflows |
+| **Ticketing and support systems** | Tools for handling customer requests |
+| **Web** | Websites, landing pages and dashboards |
 
-### 🎓 Certifications
-- **Cisco Certified Support Technician (CCST) – Networking**
-- Computer Networks Program – ITIDA
-- Cybersecurity Attack Tracking – Adrak Platform
+### Tech stack
 
-### 🔭 Right now
-- Building a multi-agent AI system that automates parts of a service business
-- Most of my client work is private (under NDA), so public demos will appear here over time
+**Languages**<br/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
 
-### 📫 Work with me
-Open to **freelance projects** and **remote roles**. Message me on [LinkedIn](https://www.linkedin.com/in/ahmed-samy-01159a367/).
+**Backend and data**<br/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+
+**Automation and messaging**<br/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/>
+<img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+<img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/>
+
+**Tools and networking**<br/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco"/>
+
+### Certifications
+
+- **Cisco Certified Support Technician (CCST), Networking**
+- Computer Networks Program, ITIDA
+- Cybersecurity Attack Tracking, Adrak Platform
+
+### Right now
+
+- Building a multi-agent AI system that automates parts of a service business.
+- Most of my client work is private (under NDA), so public demos will appear here over time.
+- Open to **freelance projects** and **remote roles**. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/ahmed-samy-01159a367/).
